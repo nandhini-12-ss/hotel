@@ -1,0 +1,213 @@
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ef;
+    text-align: center;
+}
+
+header {
+    background: #7b1e10;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    background: #f4c27a;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.content {
+    padding: 40px 20px;
+}
+
+.content h2 {
+    color: #7b1e10;
+    margin-bottom: 20px;
+}
+
+.content img {
+    width: 300px;
+    max-width: 90%;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.food {
+    display: inline-block;
+    background: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.food img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+}
+
+button {
+    background: #7b1e10;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background: #d35400;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+footer {
+    background: #7b1e10;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+} {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ef;
+    text-align: center;
+}
+
+header {
+    background: #7b1e10;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    background: #f4c27a;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.content {
+    padding: 40px 20px;
+}
+
+.content h2 {
+    color: #7b1e10;
+    margin-bottom: 20px;
+}
+
+.content img {
+    width: 300px;
+    max-width: 90%;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.food {
+    display: inline-block;
+    background: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.food img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+}
+
+button {
+    background: #7b1e10;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background: #d35400;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+footer {
+    background: #7b1e10;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
